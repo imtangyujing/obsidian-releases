@@ -35565,5 +35565,12 @@
     "author": "HyoYoonNam",
     "description": "Upload pasted images to your GitHub repository and insert the raw CDN link automatically instead of saving them locally. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hyoyoonnam/image-paste-on-github"
+  },
+  {
+    "id": "myoo-socratic-notes",
+    "name": "Myoo Socratic Notes",
+    "author": "imtangyujing",
+    "description": "Ask Socratic questions over selected Markdown text and save answers beside the source passage.",
+    "repo": "imtangyujing/Myoo"
   }
 ]
